@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Storage>
+  <Project Version="9.1">
+    <base-designpoint-name valType="String">0</base-designpoint-name>
+    <timestamp-max valType="Int64">6213</timestamp-max>
+    <framework-build-version valType="String">19.2.120.0</framework-build-version>
+    <external-version-string valType="String">Release 19.2</external-version-string>
+    <last-saved-utc valType="String">11/17/2024 11:47:34</last-saved-utc>
+    <managed-categories valType="String">[report, misc, progress]</managed-categories>
+    <logHistory valType="StringArray">
+      <ArrayEntry Index="0">GADDALA CHETAN@NITRO:C:\Users\GADDALA CHETAN\AppData\Local\Temp\WorkbenchLogs\CoreEvents18720.log</ArrayEntry>
+    </logHistory>
+    <expression-scope-container valType="String">Parameters</expression-scope-container>
+    <project-type valType="String">WB2</project-type>
+    <ReferenceCache>
+      <ProjectReferenceList>
+        <ReferenceList valType="String">{
+"9eddfe41-0cff-4108-8ba1-2d61d0d5754e": "/FileContainer/FileReference:F2",
+"fde4cb9c-474f-4536-bc07-ee911e6b94cb": "/FileContainer/FileReference:F8",
+"6223200b-44fd-4d3c-94ff-6288055fee47": "/FileContainer/FileReference:F3",
+"495a1c96-bbc1-428f-96e0-195473793fc1": "/FileContainer/FileReference:F1",
+"069cad73-1b8e-43fa-87f5-5997373a33c4": "/FileContainer/FileReference:F7",
+"8213221a-3d71-464d-ada8-d7f6fd620be7": "/FileContainer/FileReference:F4",
+"5f80b4c4-b66a-49a1-bb60-df2fffce023a": "/FileTypesContainer/FileType:GeometryFileType",
+"8e0990f7-1420-488e-9c8d-d18995e9792e": "/FileTypesContainer/FileType:EngineeringData",
+"a7afcc73-8e04-47bd-b1e6-cd9afa7f2a0a": "/FileTypesContainer/FileType:project",
+"3b0c5869-8967-4d4d-97a6-fdc0d06a54f4": "/FileTypesContainer/FileType:ACTDatabase",
+"3afb941f-0bea-49b3-a554-ec90d9f3525c": "/FileTypesContainer/FileType:MechanicalFileType",
+"070ec0cb-5e2c-40f1-bf77-8a2ccb592147": "/Schematic/Component:Engineering Data",
+"0c974c1e-fe0b-437b-85d4-1e4f3563a93c": "/Schematic/Component:Geometry",
+"8be3a683-e149-4401-af09-ae1f0febe8d4": "/Schematic/Component:Model",
+"6e8b5581-f2cb-4a7c-9426-aacb1a18b91d": "/Schematic/Component:Setup",
+"69a72de4-69bf-4fee-afef-0759609f7e9b": "/Schematic/Component:Solution",
+"8e2986f2-4af1-40d7-92f5-a784e5eec039": "/Schematic/Component:Results",
+"0006ef74-a5e0-4a5e-8e20-0cfb4d3d8454": "/Schematic/Template:Steady-State Thermal (ANSYS)",
+"962c28c1-12f0-4c08-a31f-709689cc427e": "/Schematic/Template:Fluid Flow (CFX)",
+"6c91e11a-d799-4e3e-8d9d-b1df5caeb66a": "/Schematic/Template:Static Structural (ANSYS)",
+"b911017a-5ff4-4cae-a653-afa38c890b67": "/Schematic/Template:Fluid Flow",
+"fe8c8b40-b0ae-4adf-a4b9-4dffec108f67": "/Schematic/Template:Modal (ANSYS)",
+"468c7219-3e9a-42f0-ae47-364720ba2cf7": "/Schematic/Template:Random Vibration (ANSYS)",
+"2d2b0a6b-f5fe-4fcc-ac0f-409175e00845": "/Schematic/Template:Response Spectrum (ANSYS)",
+"29bcb8a8-3ffd-458c-992b-13126b559426": "/Schematic/ComponentTemplate:EngDataCellTemplate",
+"7c70f1a2-1d80-4617-8cff-794263fe32e0": "/Schematic/System:SYS",
+"3f8dde84-ef99-41b6-a71f-52054f559c80": "/Schematic/ComponentTemplate:GeometryCellTemplate",
+"63dce62f-e62f-487c-b2b0-1363a42f5421": "/Schematic/ComponentTemplate:SimulationModelCellTemplate",
+"2dd2f5cb-9414-4efe-823e-8203b80d29be": "/Schematic/ComponentTemplate:SimulationSetupCellTemplate_ThermalSteadyStateANSYS",
+"fe508f95-3cf1-4de8-8f71-7e6250bac1d6": "/Schematic/ComponentTemplate:SimulationSolutionCellTemplate_ThermalSteadyStateANSYS",
+"5a32973e-a6fb-4f39-9f01-2ba70be39762": "/Schematic/ComponentTemplate:SimulationResultsCellTemplate_ThermalSteadyStateANSYS"
+}</ReferenceList>
+      </ProjectReferenceList>
+      <DesignPointReferenceListCollection>
+        <DesignPointReferenceList Name="0">
+          <ReferenceList valType="String">{
+"c3598e26-2cb6-4594-b6e5-ef3873bd605c": "/Engineering Data/ResourceTransferData:TransferData_material",
+"cedff7dd-2524-4049-89ca-927015ede295": "/Engineering Data/Material:Structural Steel",
+"1b9e4811-7578-45bc-adef-0ffa2bc42992": "/Engineering Data/MaterialProperty:Appearance",
+"07df5e2f-bb02-4371-a2fd-a51b212f4112": "/Engineering Data/MaterialPropertyData:Color",
+"acfd581e-e2fc-4539-ae06-bc4701566690": "/Engineering Data/MaterialVariable:Red",
+"f59efdde-fc90-453e-b858-a7a9fdd3f734": "/Engineering Data/MaterialVariable:Green",
+"91feb7d8-eb53-4c3b-abff-92fd29e977d7": "/Engineering Data/MaterialVariable:Blue",
+"3730fbcf-40d1-4040-b7b9-cbe8759f1a5d": "/Engineering Data/MaterialProperty:Compressive Ultimate Strength",
+"6c07bc70-1f24-4625-a405-205329d57b3c": "/Engineering Data/MaterialPropertyData:Compressive Ultimate Strength",
+"f72b3269-d5ff-4c4a-9e7e-15a00e372018": "/Engineering Data/MaterialVariable:Compressive Ultimate Strength",
+"3e1a0b97-cc48-4f87-92a2-7d267de0a5eb": "/Engineering Data/MaterialProperty:Compressive Yield Strength",
+"a71a5915-06fc-4e30-bd8e-e26525698c54": "/Engineering Data/MaterialPropertyData:Compressive Yield Strength",
+"3473a56b-6f92-4741-b041-32d3ae8f9ed4": "/Engineering Data/MaterialVariable:Compressive Yield Strength",
+"bc8ab515-2dca-4d58-bc2d-cbcedac7ac59": "/Engineering Data/MaterialProperty:Density",
+"29c7097e-6d74-40d3-bcf5-283120584292": "/Engineering Data/MaterialPropertyData:Density",
+"a2cc6985-326c-4f3f-b50d-1263c3b540a7": "/Engineering Data/MaterialVariable:Density",
+"7a291750-9652-4926-837b-fb152cb42a7e": "/Engineering Data/MaterialVariable:Temperature",
+"cea82442-21ed-49f4-a3d7-a889e0f20829": "/Engineering Data/MaterialVariable:Interpolation Options",
+"88b32474-15e5-4b45-8205-57a9b3c95811": "/Engineering Data/MaterialProperty:Tensile Yield Strength",
+"694f089f-497e-4065-b093-4a2235da006f": "/Engineering Data/MaterialPropertyData:Tensile Yield Strength",
+"6307b401-4be2-4d2b-8331-f51dcb64c8a1": "/Engineering Data/MaterialVariable:Tensile Yield Strength",
+"aaa1896e-824e-471b-9bdd-aa8c555b3bd2": "/Engineering Data/MaterialProperty:Tensile Ultimate Strength",
+"9ba01bff-c10e-41af-b226-fa3f50434772": "/Engineering Data/MaterialPropertyData:Tensile Ultimate Strength",
+"619a0641-0aef-485d-a273-42390548b9c3": "/Engineering Data/MaterialVariable:Tensile Ultimate Strength",
+"e627ec7d-d807-427f-a237-9288c0e346ef": "/Engineering Data/MaterialProperty:Coefficient of Thermal Expansion",
+"731a22c4-08fd-41a2-9b2f-cb660b26668f": "/Engineering Data/MaterialPropertyData:Coefficient of Thermal Expansion",
+"d2513749-7739-41b1-bf10-06f615162561": "/Engineering Data/MaterialVariable:Coefficient of Thermal Expansion",
+"1bd3585e-e4f9-401a-9a1e-67a1e08fa904": "/Engineering Data/MaterialVariable:Temperature 1",
+"45bc73ca-8ec7-42e0-b85f-cf390bf7ae47": "/Engineering Data/MaterialVariable:Interpolation Options 1",
+"9bdf4e27-75c2-45a1-b5aa-a668a07fe057": "/Engineering Data/MaterialPropertyData:Zero-Thermal-Strain Reference Temperature",
+"d1fc1d0e-70d3-4ccd-9cf6-20f9c1b5c5f5": "/Engineering Data/MaterialVariable:Zero-Thermal-Strain Reference Temperature",
+"782775d5-e2ae-4568-bde7-5125200130ca": "/Engineering Data/MaterialProperty:Specific Heat",
+"8444baf8-cb65-4acd-ab82-af9d75839efb": "/Engineering Data/MaterialPropertyData:Specific Heat",
+"5a10d63b-5eee-47c9-a659-9e4a74a5668f": "/Engineering Data/MaterialVariable:Specific Heat",
+"a53e072f-c515-45b6-af96-9d6bd7f7a3ad": "/Engineering Data/MaterialVariable:Temperature 2",
+"4ca32d6b-69cf-4e8a-aa0e-7341a676f49a": "/Engineering Data/MaterialVariable:Interpolation Options 2",
+"cdcd9e55-fe38-413e-b182-b0365a4a1140": "/Engineering Data/MaterialProperty:Thermal Conductivity",
+"4b885dd9-0a95-4616-ba8e-dfd75ba32efc": "/Engineering Data/MaterialPropertyData:Thermal Conductivity",
+"c954d065-ed0d-4391-9a41-6116db43ff3f": "/Engineering Data/MaterialVariable:Thermal Conductivity",
+"d476fe5f-b9db-4231-96b6-2cb20bfd2389": "/Engineering Data/MaterialVariable:Temperature 3",
+"6bc4d458-5792-4196-952c-ef8eb4b2652f": "/Engineering Data/MaterialVariable:Interpolation Options 3",
+"a6499d1a-87d4-4bc5-888f-af477bda54af": "/Engineering Data/MaterialProperty:S-N Curve",
+"e04770df-2271-488c-912e-7608e985639f": "/Engineering Data/MaterialPropertyData:S-N Curve",
+"f10529bb-0b40-46f8-93c8-a60918bb6136": "/Engineering Data/MaterialVariable:Alternating Stress",
+"98305610-35c8-468e-9434-0135ce982ccf": "/Engineering Data/MaterialVariable:Cycles",
+"1a2da384-6ac5-48aa-a12a-147c91e5b537": "/Engineering Data/MaterialVariable:Mean Stress",
+"3b6b1f0d-8b64-4cb4-ad21-f6cec36bd077": "/Engineering Data/MaterialProperty:Strain-Life Parameters",
+"cccc7ced-3939-46f5-8899-0e7f71494412": "/Engineering Data/MaterialPropertyData:Strain-Life Parameters",
+"91f6da08-4f7b-4889-bbff-8b7585293add": "/Engineering Data/MaterialVariable:Strength Coefficient",
+"08c54012-aad8-4e16-897f-c31d8ba1b00d": "/Engineering Data/MaterialVariable:Strength Exponent",
+"47bb3167-08ef-4aa0-a7dc-8fa39a302c92": "/Engineering Data/MaterialVariable:Ductility Coefficient",
+"a11fcb6e-4253-4bc0-8af5-2635894f7726": "/Engineering Data/MaterialVariable:Ductility Exponent",
+"5b2c1f70-9582-4e64-97ed-e2ce12aea668": "/Engineering Data/MaterialVariable:Cyclic Strength Coefficient",
+"8fb2a0e0-5dcd-4129-9240-30c5f5315899": "/Engineering Data/MaterialVariable:Cyclic Strain Hardening Exponent",
+"a62e7efc-dfb6-48d7-bd08-8e8f873fef73": "/Engineering Data/MaterialProperty:Resistivity",
+"18c74ef9-1fe4-44b4-986d-9c95c4f64a77": "/Engineering Data/MaterialPropertyData:Resistivity",
+"dd8c6365-8fe1-425a-acc6-0ec7f83b54cd": "/Engineering Data/MaterialVariable:Resistivity",
+"92daaaf8-b4ac-47af-8a14-3c7deaec4164": "/Engineering Data/MaterialVariable:Temperature 4",
+"cd54d8d0-3119-40df-802e-7a7bf93c09fc": "/Engineering Data/MaterialProperty:Elasticity",
+"4b2dd07d-cad3-4715-b7fb-7cd11e6bfc31": "/Engineering Data/MaterialPropertyData:Elasticity",
+"db62f5e2-bc96-4963-a5bc-5c5d74f6a879": "/Engineering Data/MaterialVariable:Young's Modulus",
+"f0a39833-bf5d-49fd-970f-56523fcb3dc9": "/Engineering Data/MaterialVariable:Poisson's Ratio",
+"c98e2a58-454a-49b2-a116-d2d26fe84f47": "/Engineering Data/MaterialVariable:Bulk Modulus",
+"8910ade5-4ba4-481c-a28e-18ba2cad492e": "/Engineering Data/MaterialVariable:Shear Modulus",
+"eeaead12-e4e1-459f-8cd6-4ae0c9656d6a": "/Engineering Data/MaterialVariable:Temperature 5",
+"437bb11a-1495-4f81-b91f-a579f67af5c1": "/Engineering Data/MaterialVariable:Interpolation Options 4",
+"3eeaad9f-f178-4c65-b44c-947b5268bdae": "/Engineering Data/MaterialProperty:Relative Permeability",
+"8dc7439f-efaf-47ba-877f-d9982b73e814": "/Engineering Data/MaterialPropertyData:Relative Permeability",
+"5bff7318-baa6-446d-918d-9fd7d07f9a70": "/Engineering Data/MaterialVariable:Relative Permeability",
+"164fd589-f315-467c-b27a-927c5c04f29d": "/Engineering Data/Material:Aluminum Alloy",
+"45d63c3a-f702-478b-a77c-7994248a51aa": "/Engineering Data/MaterialProperty:Appearance 1",
+"c2f7c4c2-3039-46ed-aa51-b5d1c3505d38": "/Engineering Data/MaterialPropertyData:Color 1",
+"5542218c-4b6b-4298-a0d6-755f39dd6aa2": "/Engineering Data/MaterialVariable:Red 1",
+"2215eab5-0985-4ad2-9392-243dd9b28dd1": "/Engineering Data/MaterialVariable:Green 1",
+"ef650e8f-d1d8-4458-b518-4163f02ecce0": "/Engineering Data/MaterialVariable:Blue 1",
+"438bbcb0-e8fe-4200-9393-1ad42fcc0cc8": "/Engineering Data/MaterialProperty:Compressive Ultimate Strength 1",
+"01454c59-078e-4c30-92ad-1c92690c73b3": "/Engineering Data/MaterialPropertyData:Compressive Ultimate Strength 1",
+"086c0852-c080-4f78-a91b-12484bc53766": "/Engineering Data/MaterialVariable:Compressive Ultimate Strength 1",
+"b3023432-d107-4433-8cca-318dacceea57": "/Engineering Data/MaterialProperty:Compressive Yield Strength 1",
+"5b7994f7-ac59-4a95-afb5-102054f53abf": "/Engineering Data/MaterialPropertyData:Compressive Yield Strength 1",
+"273c1f53-2350-448a-baa6-4866166600ff": "/Engineering Data/MaterialVariable:Compressive Yield Strength 1",
+"18301d2a-a922-427c-99df-9ecdbddac44a": "/Engineering Data/MaterialProperty:Density 1",
+"3fd973a6-8756-4bf3-8718-34d63e516930": "/Engineering Data/MaterialPropertyData:Density 1",
+"5511f853-d52d-4e02-9b4d-e6f982384c4c": "/Engineering Data/MaterialVariable:Density 1",
+"a2e3f8a0-dd17-4cb8-a830-2482b94f8e11": "/Engineering Data/MaterialVariable:Temperature 6",
+"d6fcb513-c13c-4a69-b3a0-e8eb9b3dfa9b": "/Engineering Data/MaterialVariable:Interpolation Options 5",
+"30a394ee-cdb2-48aa-a725-026623ff8344": "/Engineering Data/MaterialProperty:Tensile Yield Strength 1",
+"486bb1e2-bd0a-418b-a32c-d4e596f0110f": "/Engineering Data/MaterialPropertyData:Tensile Yield Strength 1",
+"eb1f144e-609b-4680-9941-64aa8d4edc8d": "/Engineering Data/MaterialVariable:Tensile Yield Strength 1",
+"d2a86051-5a50-4691-a8b0-c71742abdd9b": "/Engineering Data/MaterialProperty:Tensile Ultimate Strength 1",
+"07726fcc-fa7f-4183-9ae8-4131212bab98": "/Engineering Data/MaterialPropertyData:Tensile Ultimate Strength 1",
+"a28daa97-91eb-4595-9caf-4482a0a99d6d": "/Engineering Data/MaterialVariable:Tensile Ultimate Strength 1",
+"a4635d2d-5198-4d90-917c-9c7e3eb9b593": "/Engineering Data/MaterialProperty:Coefficient of Thermal Expansion 1",
+"bf1488db-7d2a-4071-b72f-1bdfdcb27a1a": "/Engineering Data/MaterialPropertyData:Coefficient of Thermal Expansion 1",
+"f977fdb3-47b7-4051-930b-3a0b647b1514": "/Engineering Data/MaterialVariable:Coefficient of Thermal Expansion 1",
+"d366b87e-095d-47fd-b9db-6fd16034b477": "/Engineering Data/MaterialVariable:Temperature 7",
+"fb9a4581-3dee-4dd6-9c67-90f5a1433960": "/Engineering Data/MaterialVariable:Interpolation Options 6",
+"80ee1fd2-5c94-43de-b9af-174de8d3ef6d": "/Engineering Data/MaterialPropertyData:Zero-Thermal-Strain Reference Temperature 1",
+"4506b09f-9b66-4254-bbbb-199751d84770": "/Engineering Data/MaterialVariable:Zero-Thermal-Strain Reference Temperature 1",
+"f2175e4e-d8e0-4aea-a0b4-ee7d5615eb47": "/Engineering Data/MaterialProperty:Specific Heat 1",
+"5609579c-0e89-4dbd-b336-61cc9ef7d3b7": "/Engineering Data/MaterialPropertyData:Specific Heat 1",
+"c32a92fe-2f2d-465e-8a04-64f8964fd821": "/Engineering Data/MaterialVariable:Specific Heat 1",
+"983ac3f1-bb41-48c0-9643-9ad4c93898a0": "/Engineering Data/MaterialVariable:Temperature 8",
+"a16f2486-c62d-4451-9155-1fb8ff70bc63": "/Engineering Data/MaterialVariable:Interpolation Options 7",
+"1827749c-c650-4d1e-980a-0a6bd2a0bfdc": "/Engineering Data/MaterialProperty:Thermal Conductivity 1",
+"8c5090cc-074d-4fd3-a732-9abba0cba64a": "/Engineering Data/MaterialPropertyData:Thermal Conductivity 1",
+"a2d79838-0564-4a56-9a46-d76917d790bc": "/Engineering Data/MaterialVariable:Thermal Conductivity 1",
+"45170027-b1f9-401f-867b-22b6e1f7e276": "/Engineering Data/MaterialVariable:Temperature 9",
+"276252d3-e99e-4632-8a2e-d69ddf487b1d": "/Engineering Data/MaterialVariable:Interpolation Options 8",
+"7fdbe3e2-53e7-4999-8deb-4b3c39cf525c": "/Engineering Data/MaterialProperty:S-N Curve 1",
+"7be65df8-49b6-4bda-b2f9-8b233efb10c8": "/Engineering Data/MaterialPropertyData:S-N Curve 1",
+"95094fd0-794b-4efc-95d1-b5bdee5e220c": "/Engineering Data/MaterialVariable:Alternating Stress 1",
+"fbecdb78-8aea-4f00-988d-178dbc07d980": "/Engineering Data/MaterialVariable:Cycles 1",
+"91c74321-2e92-41da-8062-5c10d104d3f8": "/Engineering Data/MaterialVariable:R-Ratio",
+"25aaf901-5566-4123-9f89-22d2fe14a76c": "/Engineering Data/MaterialProperty:Resistivity 1",
+"387aa859-96e0-4899-bc10-7901cdb3b1d2": "/Engineering Data/MaterialPropertyData:Resistivity 1",
+"3b8601af-0876-4085-b800-827ec469269a": "/Engineering Data/MaterialVariable:Resistivity 1",
+"9451dc69-31bd-4217-82d8-b0d0a30ed5e8": "/Engineering Data/MaterialVariable:Temperature 10",
+"8a9dd290-6545-4b0e-ab2a-3b014193a694": "/Engineering Data/MaterialProperty:Elasticity 1",
+"998ce1a3-ab25-4c00-beca-143bc4d92fde": "/Engineering Data/MaterialPropertyData:Elasticity 1",
+"f4faf7f5-d552-4a4e-b2d8-49f949790931": "/Engineering Data/MaterialVariable:Young's Modulus 1",
+"75b023b4-c156-4e8b-9fd0-9a6dbeb2e21e": "/Engineering Data/MaterialVariable:Poisson's Ratio 1",
+"60d9cebb-21d3-4b8c-b1bd-a2579ff8d4ce": "/Engineering Data/MaterialVariable:Bulk Modulus 1",
+"b33c6ab1-2ab2-4c1a-8bed-a39329495ce0": "/Engineering Data/MaterialVariable:Shear Modulus 1",
+"6b6dc64d-eb71-4b8f-9a4f-7572d48c6613": "/Engineering Data/MaterialVariable:Temperature 11",
+"9f25754b-943c-40d0-8a81-34cc1e1ff542": "/Engineering Data/MaterialVariable:Interpolation Options 9",
+"d0408c47-f1ef-4684-8779-225c310262c8": "/Engineering Data/MaterialProperty:Relative Permeability 1",
+"d6d3b130-a14f-4d46-a653-af61e1394519": "/Engineering Data/MaterialPropertyData:Relative Permeability 1",
+"de3fcf15-53f0-4cba-81a3-20ca767cdb7d": "/Engineering Data/MaterialVariable:Relative Permeability 1",
+"3c1633c6-d70d-4369-b520-b0544caa2f93": "/Geometry/Geometry:GeometryDataObject",
+"441f61af-f19f-45b0-a424-c0c68b733873": "/Model/MechanicalModel:MechanicalModel",
+"cd5a920a-b6f3-4e54-8fd2-fe9d43959997": "/Setup/SimulationSetup:SetupObject for Thermal|SteadyState|ANSYS",
+"6f81d9c1-e004-4fb1-8f19-0bf398a68485": "/Solution/SimulationSolution:SolutionObject for Thermal|SteadyState|ANSYS",
+"eec84283-43fd-4e0b-a965-cc23de6047f8": "/Results/SimulationResults:ResultsObject for Thermal|SteadyState|ANSYS",
+"c22dc55a-20c9-4c1e-b5d0-2930c24ac47f": "/Model/SimulationEngineeringData:SimulationEngineeringDataObject",
+"ced9cf5a-0f65-4933-844c-f240b2a4a4ab": "/Model/SimulationModelGeneratedMesh:SimulationModelGeneratedMesh",
+"9f5b6707-a66b-4832-83c6-bb5cdcf924d3": "/Model/SimulationModelGeneratedPMDB:SimulationModelGeneratedPMDB",
+"31089de2-9b1c-481f-8475-3c98b81733fd": "/Model/SimulationGeneratedSolidMesh:SimulationGeneratedSolidMesh",
+"0d948ca7-bffc-40c2-954a-a0af69983936": "/Engineering Data/EngineeringData:Engineering Data",
+"88a78964-7ca5-47d4-8f54-b9f67c7294e0": "/Results/SimulationResultsStlZip:SimulationResultsStlZip"
+}</ReferenceList>
+        </DesignPointReferenceList>
+      </DesignPointReferenceListCollection>
+    </ReferenceCache>
+  </Project>
+  <Addins>
+    <addin-list valType="String">[Ansys.ParameterManager.ParameterManagerAddin, Ansys.ProjectSchematic.ProjectSchematicAddin, Ansys.ProjectReporting.Addin, Ansys.Graphics.GraphicsAddin, Ansys.Units.Commands.Addin]</addin-list>
+    <Addin Name="Ansys.ParameterManager.ParameterManagerAddin" Version="7.3" />
+    <Addin Name="Ansys.ProjectSchematic.ProjectSchematicAddin" Version="11.3" />
+    <Addin Name="Ansys.ProjectReporting.Addin" Version="6.0" />
+    <Addin Name="Ansys.Graphics.GraphicsAddin" Version="1.1" />
+    <Addin Name="Ansys.Units.Commands.Addin" Version="7.1" />
+  </Addins>
+  <Containers>
+    <container-map valType="String">{"FileContainer": Project:FileContainer, "Messages": Project:Messages, "Parameters": Ansys.ParameterManager.ParameterManagerAddin:parameters, "Schematic": Ansys.ProjectSchematic.ProjectSchematicAddin:Default, "ReportDataContainer": Ansys.ProjectReporting.Addin:ReportDataContainer, "Graphics": Ansys.Graphics.GraphicsAddin:graphics, "Units": Ansys.Units.Commands.Addin:Units}</container-map>
+    <static-container-ids valType="String">{"FileContainer": FileManager, "Parameters": Parameters, "Schematic": Schematic, "ReportDataContainer": ReportDataContainer, "Graphics": Graphics, "Units": Units}</static-container-ids>
+    <Container Name="FileContainer" Version="1.0">
+      <container-type valType="String">Project:FileContainer</container-type>
+      <static-id valType="String">FileManager</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 6213, "Input": 1367, "Output": 1367}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/FileContainer/FileReference:F1" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F1</object-name>
+        <member-data valType="String">{"DisplayText": "fuselage - Copy.stp", "FileType": $$5f80b4c4-b66a-49a1-bb60-df2fffce023a, "DependentFiles": [], "ContainerAssociations": ["Geometry"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"C:\designing\fuselage - Copy.stp", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F2" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F2</object-name>
+        <member-data valType="String">{"DisplayText": "material.engd", "FileType": $$8e0990f7-1420-488e-9c8d-d18995e9792e, "DependentFiles": [], "ContainerAssociations": ["Engineering Data"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\SYS\ENGD\material.engd", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F3" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F3</object-name>
+        <member-data valType="String">{"DisplayText": "SYS.agdb", "FileType": $$5f80b4c4-b66a-49a1-bb60-df2fffce023a, "DependentFiles": [], "ContainerAssociations": ["Geometry"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\SYS\DM\SYS.agdb", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F4" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F4</object-name>
+        <member-data valType="String">{"DisplayText": "SYS.engd", "FileType": $$8e0990f7-1420-488e-9c8d-d18995e9792e, "DependentFiles": [], "ContainerAssociations": ["Model"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\global\MECH\SYS.engd", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F5" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F5</object-name>
+        <member-data valType="String">{"DisplayText": "fuselage thermal.wbpj", "FileType": $$a7afcc73-8e04-47bd-b1e6-cd9afa7f2a0a, "DependentFiles": [], "ContainerAssociations": [], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": "$(ProjectName).wbpj", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F6" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F6</object-name>
+        <member-data valType="String">{"DisplayText": "act.dat", "FileType": $$3b0c5869-8967-4d4d-97a6-fdc0d06a54f4, "DependentFiles": [], "ContainerAssociations": [], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\act.dat", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F7" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F7</object-name>
+        <member-data valType="String">{"DisplayText": "SYS.mechdb", "FileType": $$3afb941f-0bea-49b3-a554-ec90d9f3525c, "DependentFiles": [], "ContainerAssociations": ["Model"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\global\MECH\SYS.mechdb", "ReferenceCount": 1}</member-data>
+      </Object>
+      <Object Name="/FileContainer/FileReference:F8" Version="1.0">
+        <class-type valType="String">FileReference</class-type>
+        <object-name valType="String">F8</object-name>
+        <member-data valType="String">{"DisplayText": "EngineeringData.xml", "FileType": $$8e0990f7-1420-488e-9c8d-d18995e9792e, "DependentFiles": [], "ContainerAssociations": ["Engineering Data"], "SkipForDesignPointDuplication": False, "IsDeletable": True, "ExternalSource": None, "LastDownloadFromRepository": -1, "Location": r"$(ProjectName)_files\dp0\SYS\ENGD\EngineeringData.xml", "ReferenceCount": 1}</member-data>
+      </Object>
+    </Container>
+    <Container Name="Messages" Version="1.0">
+      <container-type valType="String">Project:Messages</container-type>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1368, "Input": 1368, "Output": 1368}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+    </Container>
+    <Container Name="Parameters" Version="1.0">
+      <container-type valType="String">Ansys.ParameterManager.ParameterManagerAddin:parameters</container-type>
+      <static-id valType="String">Parameters</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <maxUpdateOrder valType="Double">1</maxUpdateOrder>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 6206, "Input": 6207, "Output": 1371}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Parameters/DesignPoint:0" Version="1.0">
+        <class-type valType="String">DesignPoint</class-type>
+        <object-name valType="String">0</object-name>
+        <member-data valType="String">{"DisplayText": "DP 0", "JustDuplicated": False, "PartiallyRetainedData": [], "ValidRetainedData": [], "ErrorsOnLastUpdate": {}, "LastUpdateInformation": {"DidUpdate": "True", "DidPreRsmUpdate": "False", "UpdatedComponents": "Model in SYS"}, "Parameters": {}, "ParameterErrors": {}, "CurrentValues": {}, "ParameterStatus": {}, "Note": None, "IsUpToDate": True, "Exported": True, "Retained": True, "CurrentStateExported": False, "IsDataModelValid": True, "HasRetainedData": True, "HasBeenSolved": True, "UpdateOrder": 1}</member-data>
+        <properties-setByUserFlag-data valType="String">["IsDataModelValid"]</properties-setByUserFlag-data>
+      </Object>
+      <Object Name="/Parameters/DesignPointReportSetting:Design Points Report Setting" Version="1.0">
+        <class-type valType="String">DesignPointReportSetting</class-type>
+        <object-name valType="String">Design Points Report Setting</object-name>
+        <member-data valType="String">{"DisplayText": "Design Points Report Setting", "DesignPointReportImage": "None"}</member-data>
+      </Object>
+      <ParameterToPropertyMap />
+    </Container>
+    <Container Name="Schematic" Version="1.0">
+      <container-type valType="String">Ansys.ProjectSchematic.ProjectSchematicAddin:Default</container-type>
+      <static-id valType="String">Schematic</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 6166, "Input": 6187, "Output": 1374}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Schematic/System:SYS" Version="1.0">
+        <class-type valType="String">System</class-type>
+        <object-name valType="String">SYS</object-name>
+        <member-data valType="String">{"DisplayText": "Steady-State Thermal", "Components": [$$070ec0cb-5e2c-40f1-bf77-8a2ccb592147, $$0c974c1e-fe0b-437b-85d4-1e4f3563a93c, $$8be3a683-e149-4401-af09-ae1f0febe8d4, $$6e8b5581-f2cb-4a7c-9426-aacb1a18b91d, $$69a72de4-69bf-4fee-afef-0759609f7e9b, $$8e2986f2-4af1-40d7-92f5-a784e5eec039], "ComponentGroups": [], "SystemVisible": True, "RequiredComponents": [$$8be3a683-e149-4401-af09-ae1f0febe8d4, $$6e8b5581-f2cb-4a7c-9426-aacb1a18b91d], "ExcludedComponentTemplates": [], "Attributes": {"PhysicsType": "Thermal", "AnalysisType": "SteadyState", "SolverType": "ANSYS", "SolverTypeDisplayString": "Mechanical APDL", "PhysicsTypeDisplayString": "Thermal", "AnalysisTypeDisplayString": "Steady-State", "SystemName": "Steady-State Thermal (ANSYS)", "IsCreated": "True", "AlreadyInSystem": "Yes", "VOLATILE:SystemName": "SYS"}, "SystemType": "Steady-State Thermal (ANSYS)", "HeaderText": "Steady-State Thermal", "SystemTypeAbbreviation": "SYS", "UniqueSystemDirectoryName": "SYS", "Physics": [], "AnalysisType": None, "SystemHelpId": "wb2sb_ssthermalAN", "AdditionalSystemHelpId": None, "IsParametric": False, "CreatedFromTemplate": $$0006ef74-a5e0-4a5e-8e20-0cfb4d3d8454, "Notes": None, "LayoutChildren": [], "LayoutIndex": 1}</member-data>
+      </Object>
+      <Object Name="/Schematic/SchematicSettings:Schematic Settings" Version="1.0">
+        <class-type valType="String">SchematicSettings</class-type>
+        <object-name valType="String">Schematic Settings</object-name>
+        <member-data valType="String">{"DisplayText": "Schematic Settings", "WireBundling": False, "ShowSystemCoordinates": True, "Notes": None, "SuspendCollectingRSMResult": False}</member-data>
+      </Object>
+      <Object Name="/Schematic/DesignPointSolveSettings:Design Points Update Settings" Version="1.0">
+        <class-type valType="String">DesignPointSolveSettings</class-type>
+        <object-name valType="String">Design Points Update Settings</object-name>
+        <member-data valType="String">{"DisplayText": "Design Points Update Settings", "UpdateOption": "Foreground", "RsmUserString": None, "ConfiguredQueue": {"OptionIcons": None, "OptionLabels": "Local", "Options": "Local", "ReadOnlyOptions": None, "OptionFeatureFlags": None, "OptionFilterFlags": None, "OptionLicenseFlags": None, "Value": "Local"}, "RsmJobName": "Workbench", "UpdateMethod": "Foreground", "JobControl": "OneJobAllDesignPoints", "MaxNumberOfJobs": 1, "UpdateOrder": "UpdateFromCurrentDesignPoint", "PreRSMUpdate": "None", "AllowRemoteGeometryUpdate": False, "PartialUpdate": "None", "RetainPartialUpdate": "None", "LicenseCheckout": "OnDemand", "DelayReservedLicenseCheckout": False, "ReservedLicensingExcludesPreRsmUpdate": False, "ComponentExecutionMode": "Serial", "NumberOfCoresPerJob": 2, "KeepFailedDesignPointFiles": False, "RetainFailedDesignPoints": False, "DesignPointRetainedOrExportedUpdate": "Parameters", "DesignPointUpdateTimeout": -1}</member-data>
+      </Object>
+      <Object Name="/Schematic/HeldLicenseSettings:User Reserved Licenses" Version="1.0">
+        <class-type valType="String">HeldLicenseSettings</class-type>
+        <object-name valType="String">User Reserved Licenses</object-name>
+        <member-data valType="String">{"DisplayText": "User Reserved Licenses", "ReservedSet": {}}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:FSI: Fluid Flow (CFX) -&gt; Static Structural" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">FSI: Fluid Flow (CFX) -&gt; Static Structural</object-name>
+        <member-data valType="String">{"DisplayText": "FSI: Fluid Flow (CFX) -&gt; Static Structural", "SystemTemplates": [$$962c28c1-12f0-4c08-a31f-709689cc427e, $$6c91e11a-d799-4e3e-8d9d-b1df5caeb66a], "SystemNames": ["Fluid Flow (CFX)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Fluid Flow (CFX):Geometry", "Static Structural (ANSYS):Geometry"], ["Connect", "Fluid Flow (CFX):Solution:CFXTransferResultsTemplate", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Fluid Flow (CFX)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Fluid Flow (CFX)": ["Static Structural (ANSYS)"]}}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:FSI: Fluid Flow (FLUENT) -&gt; Static Structural" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">FSI: Fluid Flow (FLUENT) -&gt; Static Structural</object-name>
+        <member-data valType="String">{"DisplayText": "FSI: Fluid Flow (FLUENT) -&gt; Static Structural", "SystemTemplates": [$$b911017a-5ff4-4cae-a653-afa38c890b67, $$6c91e11a-d799-4e3e-8d9d-b1df5caeb66a], "SystemNames": ["Fluid Flow (FLUENT)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Fluid Flow (FLUENT):Geometry", "Static Structural (ANSYS):Geometry"], ["Connect", "Fluid Flow (FLUENT):Solution", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Fluid Flow (FLUENT)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Fluid Flow (FLUENT)": ["Static Structural (ANSYS)"]}}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Thermal-Stress" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Thermal-Stress</object-name>
+        <member-data valType="String">{"DisplayText": "Thermal-Stress", "SystemTemplates": [$$0006ef74-a5e0-4a5e-8e20-0cfb4d3d8454, $$6c91e11a-d799-4e3e-8d9d-b1df5caeb66a], "SystemNames": ["Steady-State Thermal (ANSYS)", "Static Structural (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Steady-State Thermal (ANSYS):Engineering Data", "Static Structural (ANSYS):Engineering Data"], ["Share", "Steady-State Thermal (ANSYS):Geometry", "Static Structural (ANSYS):Geometry"], ["Share", "Steady-State Thermal (ANSYS):Model", "Static Structural (ANSYS):Model"], ["Connect", "Steady-State Thermal (ANSYS):Solution", "Static Structural (ANSYS):Setup"]], "LayoutIndices": {"Steady-State Thermal (ANSYS)": 1, "Static Structural (ANSYS)": 0}, "LayoutChildren": {"Steady-State Thermal (ANSYS)": ["Static Structural (ANSYS)"]}}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Pre-Stress Modal" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Pre-Stress Modal</object-name>
+        <member-data valType="String">{"DisplayText": "Pre-Stress Modal", "SystemTemplates": [$$6c91e11a-d799-4e3e-8d9d-b1df5caeb66a, $$fe8c8b40-b0ae-4adf-a4b9-4dffec108f67], "SystemNames": ["Static Structural (ANSYS)", "Modal (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Static Structural (ANSYS):Engineering Data", "Modal (ANSYS):Engineering Data"], ["Share", "Static Structural (ANSYS):Geometry", "Modal (ANSYS):Geometry"], ["Share", "Static Structural (ANSYS):Model", "Modal (ANSYS):Model"], ["Connect", "Static Structural (ANSYS):Solution", "Modal (ANSYS):Setup"]], "LayoutIndices": {"Static Structural (ANSYS)": 1, "Modal (ANSYS)": 0}, "LayoutChildren": {"Static Structural (ANSYS)": ["Modal (ANSYS)"]}}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Random Vibration" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Random Vibration</object-name>
+        <member-data valType="String">{"DisplayText": "Random Vibration", "SystemTemplates": [$$fe8c8b40-b0ae-4adf-a4b9-4dffec108f67, $$468c7219-3e9a-42f0-ae47-364720ba2cf7], "SystemNames": ["Modal (ANSYS)", "Random Vibration (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Modal (ANSYS):Engineering Data", "Random Vibration (ANSYS):Engineering Data"], ["Share", "Modal (ANSYS):Geometry", "Random Vibration (ANSYS):Geometry"], ["Share", "Modal (ANSYS):Model", "Random Vibration (ANSYS):Model"], ["Connect", "Modal (ANSYS):Solution", "Random Vibration (ANSYS):Setup"]], "LayoutIndices": {"Modal (ANSYS)": 1, "Random Vibration (ANSYS)": 0}, "LayoutChildren": {"Modal (ANSYS)": ["Random Vibration (ANSYS)"]}}</member-data>
+      </Object>
+      <Object Name="/Schematic/CustomProjectTemplate:Response Spectrum" Version="1.0">
+        <class-type valType="String">CustomProjectTemplate</class-type>
+        <object-name valType="String">Response Spectrum</object-name>
+        <member-data valType="String">{"DisplayText": "Response Spectrum", "SystemTemplates": [$$fe8c8b40-b0ae-4adf-a4b9-4dffec108f67, $$2d2b0a6b-f5fe-4fcc-ac0f-409175e00845], "SystemNames": ["Modal (ANSYS)", "Response Spectrum (ANSYS)"], "ToolboxGroup": "Custom Systems", "AdditionalSystemHelpId": None, "PostCreationSteps": [["Share", "Modal (ANSYS):Engineering Data", "Response Spectrum (ANSYS):Engineering Data"], ["Share", "Modal (ANSYS):Geometry", "Response Spectrum (ANSYS):Geometry"], ["Share", "Modal (ANSYS):Model", "Response Spectrum (ANSYS):Model"], ["Connect", "Modal (ANSYS):Solution", "Response Spectrum (ANSYS):Setup"]], "LayoutIndices": {"Modal (ANSYS)": 1, "Response Spectrum (ANSYS)": 0}, "LayoutChildren": {"Modal (ANSYS)": ["Response Spectrum (ANSYS)"]}}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Engineering Data" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Engineering Data</object-name>
+        <member-data valType="String">{"DisplayText": "Engineering Data", "ImageName": "EngDataComponent16x16", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Engineering Data", "_overwrittenUpdatable": None, "Template": $$29bcb8a8-3ffd-458c-992b-13126b559426, "InSystem": $$7c70f1a2-1d80-4617-8cff-794263fe32e0, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Geometry" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Geometry</object-name>
+        <member-data valType="String">{"DisplayText": "Geometry", "ImageName": "cad_designmodeler", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Geometry", "_overwrittenUpdatable": None, "Template": $$3f8dde84-ef99-41b6-a71f-52054f559c80, "InSystem": $$7c70f1a2-1d80-4617-8cff-794263fe32e0, "MasterSources": {"Sources": []}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": None, "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Model" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Model</object-name>
+        <member-data valType="String">{"DisplayText": "Model", "ImageName": "model2", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Model", "_overwrittenUpdatable": None, "Template": $$63dce62f-e62f-487c-b2b0-1363a42f5421, "InSystem": $$7c70f1a2-1d80-4617-8cff-794263fe32e0, "MasterSources": {"Sources": [[{"DataType": "EngineeringData", "Component": $$070ec0cb-5e2c-40f1-bf77-8a2ccb592147, "Transfer": None}], [{"DataType": "Geometry", "Component": $$0c974c1e-fe0b-437b-85d4-1e4f3563a93c, "Transfer": None}]]}, "Notes": None, "UsedLicenses": {}, "ActiveTransferComponents": [], "Solver": "", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Setup" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Setup</object-name>
+        <member-data valType="String">{"DisplayText": "Setup", "ImageName": "setup", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Setup", "_overwrittenUpdatable": None, "Template": $$2dd2f5cb-9414-4efe-823e-8203b80d29be, "InSystem": $$7c70f1a2-1d80-4617-8cff-794263fe32e0, "MasterSources": {"Sources": [[{"DataType": "MechanicalModel", "Component": $$8be3a683-e149-4401-af09-ae1f0febe8d4, "Transfer": None}], [{"DataType": "MechanicalMesh", "Component": $$8be3a683-e149-4401-af09-ae1f0febe8d4, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "ANSYS", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Solution" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Solution</object-name>
+        <member-data valType="String">{"DisplayText": "Solution", "ImageName": "Mechanical_Solution", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Solution", "_overwrittenUpdatable": None, "Template": $$fe508f95-3cf1-4de8-8f71-7e6250bac1d6, "InSystem": $$7c70f1a2-1d80-4617-8cff-794263fe32e0, "MasterSources": {"Sources": [[{"DataType": "SimulationSetup", "Component": $$6e8b5581-f2cb-4a7c-9426-aacb1a18b91d, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "ANSYS", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+      <Object Name="/Schematic/Component:Results" Version="1.0">
+        <class-type valType="String">Component</class-type>
+        <object-name valType="String">Results</object-name>
+        <member-data valType="String">{"DisplayText": "Results", "ImageName": "results", "ComponentStateOnLastFailure": "UpToDate", "AlwaysBePartOfDpUpdate": False, "FullyUpToDateOnDps": None, "CoupledClients": [], "SubComponents": [], "DataSharedFrom": None, "DataSharing": "None", "DataContainer": "Results", "_overwrittenUpdatable": None, "Template": $$5a32973e-a6fb-4f39-9f01-2ba70be39762, "InSystem": $$7c70f1a2-1d80-4617-8cff-794263fe32e0, "MasterSources": {"Sources": [[{"DataType": "SimulationSolution", "Component": $$69a72de4-69bf-4fee-afef-0759609f7e9b, "Transfer": None}]]}, "Notes": None, "UsedLicenses": None, "ActiveTransferComponents": [], "Solver": "ANSYS", "IsFailedState": False, "UpdateConditionParameter": None}</member-data>
+      </Object>
+    </Container>
+    <Container Name="ReportDataContainer" Version="1.0">
+      <container-type valType="String">Ansys.ProjectReporting.Addin:ReportDataContainer</container-type>
+      <static-id valType="String">ReportDataContainer</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1658, "Input": 1649, "Output": 1649}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+    </Container>
+    <Container Name="Graphics" Version="1.0">
+      <container-type valType="String">Ansys.Graphics.GraphicsAddin:graphics</container-type>
+      <static-id valType="String">Graphics</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 5917, "Input": 1659, "Output": 1659}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+    </Container>
+    <Container Name="Units" Version="1.0">
+      <container-type valType="String">Ansys.Units.Commands.Addin:Units</container-type>
+      <static-id valType="String">Units</static-id>
+      <storage-scheme-id valType="String">version-1-format</storage-scheme-id>
+      <deleted-sources valType="String">[]</deleted-sources>
+      <last-updated valType="Int64">0</last-updated>
+      <last-modified-by-usage valType="String">{"Extrinsic": 1660, "Input": 5932, "Output": 1660}</last-modified-by-usage>
+      <outputs-generated-by-type valType="String">{}</outputs-generated-by-type>
+      <contains-significant-data valType="Boolean">false</contains-significant-data>
+      <Object Name="/Units/UnitSystemProjectSettings:UnitSystemProjectSettings" Version="1.0">
+        <class-type valType="String">UnitSystemProjectSettings</class-type>
+        <object-name valType="String">UnitSystemProjectSettings</object-name>
+        <member-data valType="String">{"DisplayText": "UnitSystemProjectSettings", "DataContainerUnitSystemRegistry": {"Geometry": "DesignModelerUnitSystem_m"}}</member-data>
+      </Object>
+      <Object Name="/Units/UnitSystem:UnitSys" Version="1.0">
+        <class-type valType="String">UnitSystem</class-type>
+        <object-name valType="String">UnitSys</object-name>
+        <member-data valType="String">{"DisplayText": "Metric (kg,m,s,°C,A,N,V)", "ChangedQuantityUnits": {"Temperature": "C", "Energy Source Coefficient": "W m^-3 C^-1", "Heat Transfer Coefficient": "W m^-2 C^-1", "InvTemp1": "C^-1", "InvTemp2": "C^-2", "InvTemp3": "C^-3", "InvTemp4": "C^-4", "Molar Entropy": "J mol^-1 C^-1", "Normalized Value": "m m^-1", "Seebeck Coefficient": "V C^-1", "Specific Entropy": "J kg^-1 C^-1", "Specific Heat Capacity": "J kg^-1 C^-1", "Temperature Gradient": "C m^-1", "Thermal Conductivity": "W m^-1 C^-1", "Thermal Expansivity": "C^-1", "Stress Per Temperature": "Pa C^-1", "Temperature Difference": "C", "Density Derivative wrt Temperature": "kg m^-3 C^-1", "Pressure Derivative wrt Temperature": "Pa C^-1", "Thermal Capacitance": "J C^-1", "Thermal Conductance": "W C^-1", "Thermal Contact Resistance": "W^-1 m^2 C"}, "UnitSystemName": "MKS_STANDARD", "BaseUnitSystemName": "SI", "IsProjectUnitSystem": True, "IsDefault": False}</member-data>
+      </Object>
+      <Object Name="/Units/UnitSystem:UnitSys 1" Version="1.0">
+        <class-type valType="String">UnitSystem</class-type>
+        <object-name valType="String">UnitSys 1</object-name>
+        <member-data valType="String">{"DisplayText": "DesignModeler Unit System (m, degree)", "ChangedQuantityUnits": {"Angle": "degree", "Temperature": "C", "Density Derivative wrt Temperature": "kg m^-3 C^-1", "Energy Source Coefficient": "W m^-3 C^-1", "Heat Transfer Coefficient": "W m^-2 C^-1", "Inverse Angle": "degree^-1", "Molar Entropy": "J mol^-1 C^-1", "Pressure Derivative wrt Temperature": "Pa C^-1", "Seebeck Coefficient": "V C^-1", "Specific Entropy": "J kg^-1 C^-1", "Specific Heat Capacity": "J kg^-1 C^-1", "Stress Per Temperature": "Pa C^-1", "Temperature Difference": "C", "Temperature Gradient": "C m^-1", "InvTemp1": "C^-1", "InvTemp2": "C^-2", "InvTemp3": "C^-3", "InvTemp4": "C^-4", "Thermal Capacitance": "J C^-1", "Thermal Conductance": "W C^-1", "Thermal Conductivity": "W m^-1 C^-1", "Thermal Contact Resistance": "W^-1 m^2 C", "Thermal Expansivity": "C^-1"}, "UnitSystemName": "DesignModelerUnitSystem_m", "BaseUnitSystemName": "SI", "IsProjectUnitSystem": False, "IsDefault": False}</member-data>
+      </Object>
+    </Container>
+  </Containers>
+</Storage>
